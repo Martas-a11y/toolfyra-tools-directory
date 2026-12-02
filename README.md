@@ -33,3 +33,19 @@ financial numbers you paste into a Toolfyra tool are never sent to a server.
 - [llms.txt](https://toolfyra.com/llms.txt) — curated site map for LLMs
 - [ai.txt](https://toolfyra.com/ai.txt) — AI crawler policy
 - [tools.json](https://toolfyra.com/tools.json) — full tool index as JSON
+
+<!-- session32-newtools -->
+
+## New in December 2026 — 9 new free tools
+
+- [Mixed Number Calculator](https://toolfyra.com/mixed-number-calculator.html) — Add, subtract, multiply and divide mixed numbers like 2¾ with every conversion step shown.
+- [FOIL Calculator](https://toolfyra.com/foil-calculator.html) — Multiply binomials (and any polynomials) with First–Outer–Inner–Last products labelled.
+- [Discriminant Calculator](https://toolfyra.com/discriminant-calculator.html) — b² − 4ac with root classification, exact radical roots, vertex and a cubic mode.
+- [Gaussian Elimination Calculator](https://toolfyra.com/gaussian-elimination-calculator.html) — Solve 2×2–6×6 systems with every row operation, echelon form, rank and determinant.
+- [Fourier Series Calculator](https://toolfyra.com/fourier-series-calculator.html) — a₀, aₙ, bₙ coefficients with a live partial-sum graph and coefficient table.
+- [Gradient Calculator](https://toolfyra.com/gradient-calculator.html) — Slope between two points (%, angle, 1-in-X) and the ∇f gradient vector with symbolic partials.
+- [Diagonal Calculator](https://toolfyra.com/diagonal-calculator.html) — Rectangle, box, screen and polygon diagonals from Pythagoras — both directions.
+- [Etsy Store Name Generator](https://toolfyra.com/etsy-store-name-generator.html) — Shop-name ideas that pass Etsy's 4–20 character, no-space rules, with availability links.
+- [Instagram Name Generator](https://toolfyra.com/instagram-name-generator.html) — Handle ideas rule-checked against Instagram's username limits, with fancy display fonts.
+
+All tools run entirely in the browser — no signup, no uploads, no tracking. Full catalog: [toolfyra.com](https://toolfyra.com/) · [llms.txt](https://toolfyra.com/llms.txt) · [tools.json](https://toolfyra.com/tools.json).
